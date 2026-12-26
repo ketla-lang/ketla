@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>pub stic me fn new(${1:int value}) init (me result) {
+    $0
+    return result
+}
+</string>
+	<key>name</key>
+	<string>constructor</string>
+	<key>scope</key>
+	<string>source.ketla</string>
+	<key>tabTrigger</key>
+	<string>ctor</string>
+	<key>uuid</key>
+	<string>167058b9-9806-4259-b9f5-108139ed3f59</string>
+</dict>
+</plist>

@@ -1,0 +1,12 @@
+class {
+    prt fd inst str name
+
+    prt stic me fn new(str name) init (me result) {
+        result.name = name
+        return result
+    }
+
+    pub inst str fn getName() {
+        return cuin.name
+    }
+}

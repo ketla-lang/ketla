@@ -1,0 +1,28 @@
+class {
+    prt fd inst int field
+    prt fd inst [int] arr
+
+    pub stic me fn new(int i) init (me result) {
+        result.field = i
+        result.arr = [int, 10]:[0,1,2,3,4,5,6,7,8,9]
+        return result
+    }
+
+    pub inst int fn get() {
+        return cuin.field
+    }
+
+    pub inst int fn function(int i) {
+        if (i == 0) {
+            return 10000I
+        }
+        while (i == 1000) {
+            i += 1
+        }
+        return i + 1I;
+    }
+
+    pub stic Sample fn make(int i) {
+        return Sample.new(i)
+    }
+}

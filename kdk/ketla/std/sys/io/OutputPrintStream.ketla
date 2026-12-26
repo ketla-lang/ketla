@@ -1,0 +1,11 @@
+import ketla.std.sys.io.PrintStream
+
+class impl PrintStream {
+    prt stic me fn new() init (me result) {
+        return result
+    }
+
+    pub stic native me fn instance()
+
+    pub inst native gen<T> void fn println(T value)
+}

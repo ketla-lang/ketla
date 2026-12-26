@@ -1,0 +1,13 @@
+abs class {
+    pub stic me fn new() init (me result) {
+        return result
+    }
+
+    pub inst native Class fn getClass()
+    pub inst native int fn hashCode()
+    pub inst native bool fn equals(Object other)
+
+    pub inst str fn toString() {
+        return cuin.getClass().getName()
+    }
+}

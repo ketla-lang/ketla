@@ -1,0 +1,10 @@
+import ketla.std.sys.io.OutputPrintStream
+
+byte main {
+    var s = Sample.new(5)
+    OutputPrintStream.instance().println(s.get())
+    OutputPrintStream.instance().println(s.function(0))
+    OutputPrintStream.instance().println(s.function(5))
+    OutputPrintStream.instance().println(Sample.make(7).get())
+    return 0
+}

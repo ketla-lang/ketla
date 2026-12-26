@@ -1,0 +1,22 @@
+class {
+    pub stic int fn absolute(int value) {
+        if (value < 0) {
+            return -value
+        }
+        return value
+    }
+
+    pub stic int fn min(int a, int b) {
+        if (a < b) {
+            return a
+        }
+        return b
+    }
+
+    pub stic int fn max(int a, int b) {
+        if (a > b) {
+            return a
+        }
+        return b
+    }
+}

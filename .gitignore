@@ -1,0 +1,13 @@
+# build output
+/target/
+/hello
+/c_hello
+*.o
+*.out
+
+# local bench / scratch
+/b.json
+/bench/out/
+
+# JetBrains
+.idea/

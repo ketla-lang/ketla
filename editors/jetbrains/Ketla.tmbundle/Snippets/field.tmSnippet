@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>content</key>
+	<string>prt fd inst ${1:int} ${2:name}
+</string>
+	<key>name</key>
+	<string>instance field</string>
+	<key>scope</key>
+	<string>source.ketla</string>
+	<key>tabTrigger</key>
+	<string>field</string>
+	<key>uuid</key>
+	<string>c8b5a597-3a86-460d-94a0-68f31ef0cc08</string>
+</dict>
+</plist>

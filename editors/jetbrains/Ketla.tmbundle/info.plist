@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>name</key>
+	<string>Ketla</string>
+	<key>uuid</key>
+	<string>b1f24095-0b6a-4450-b996-cf3e0b114cfa</string>
+	<key>description</key>
+	<string>Syntax highlighting, folding, comments, and snippets for the Ketla language.</string>
+</dict>
+</plist>

@@ -1,0 +1,10 @@
+import ketla.std.sys.io.OutputPrintStream
+import ketla.std.sys.io.ErrputPrintStream
+
+byte main {
+    var out = OutputPrintStream.instance()
+    var err = ErrputPrintStream.instance()
+    out.println("Hello World")
+    err.println("Hello Ketla!(Err)")
+    return 0
+}
